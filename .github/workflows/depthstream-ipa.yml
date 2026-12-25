@@ -1,0 +1,29 @@
+# GitHub에 올리면 Mac 없이 iPhone 앱(서명 안 된 .ipa)을 만들어 줌.
+# Actions 탭 → "DepthStream IPA" → Run workflow → 끝나면 Artifacts 에서 DepthStream-ipa 내려받기
+# 설치: Windows에서 Sideloadly 로 내 Apple ID 로 서명해 설치 (무료 계정은 7일마다 다시 설치)
+name: DepthStream IPA
+on:
+  workflow_dispatch:
+  push:
+    paths: ["ios/**"]
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: XcodeGen
+        run: brew install xcodegen
+      - name: Build
+        working-directory: ios
+        run: |
+          xcodegen generate
+          xcodebuild -project DepthStream.xcodeproj -scheme DepthStream -configuration Release \
+            -sdk iphoneos -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/DepthStream.app Payload/
+          zip -qry DepthStream-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DepthStream-ipa
+          path: ios/DepthStream-unsigned.ipa

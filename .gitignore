@@ -1,0 +1,13 @@
+.godot/
+*.import
+__pycache__/
+*.pyc
+.venv/
+build/
+vision/hand_landmarker.task
+vision/camera_calib.json
+vision/depth_calib.json
+# Your own character art stays local
+characters/*.png
+ios/DepthStream.xcodeproj/
+ios/DepthStream/Info.plist

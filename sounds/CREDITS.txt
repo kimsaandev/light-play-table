@@ -1,0 +1,24 @@
+Animal recordings
+=================
+
+These recordings are not covered by the project's MIT licence. Each file keeps the licence below.
+All of them were trimmed, faded and level-matched for this project. The adapted CC BY-SA files are
+shared under the same licence as their source.
+
+cat.ogg      "Meow.ogg", originally uploaded by Dcrosby at English Wikipedia
+             CC BY-SA 3.0   https://commons.wikimedia.org/wiki/File:Meow.ogg
+dog.ogg      "Barking of a dog.ogg" by Amada44
+             CC BY-SA 3.0   https://commons.wikimedia.org/wiki/File:Barking_of_a_dog.ogg
+dog_2.ogg    "Barking of a dog 2.ogg" by Amada44
+             CC BY-SA 3.0   https://commons.wikimedia.org/wiki/File:Barking_of_a_dog_2.ogg
+cow.ogg      "Mudchute cow 1.ogg" by Secretlondon
+             CC BY-SA 3.0   https://commons.wikimedia.org/wiki/File:Mudchute_cow_1.ogg
+duck.ogg     "Anas platyrhynchos - Mallard - XC62258.ogg" by Jonathon Jongsma
+             CC BY-SA 3.0   https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_-_Mallard_-_XC62258.ogg
+sheep.ogg    "Sheep bleating.ogg" by earthcalling, first part
+sheep_2.ogg  the same recording, last part
+             Public domain  https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg
+
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+The pig and every other sound effect are synthesised in scripts/sfx.gd.

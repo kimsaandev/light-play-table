@@ -1,0 +1,29 @@
+# XcodeGen 설정: Mac에서 `xcodegen generate` → DepthStream.xcodeproj 생성
+name: DepthStream
+options:
+  bundleIdPrefix: com.kidstable
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  DepthStream:
+    type: application
+    platform: iOS
+    sources: [DepthStream]
+    info:
+      path: DepthStream/Info.plist
+      properties:
+        CFBundleDisplayName: 깊이 스트림
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        NSCameraUsageDescription: LiDAR 깊이로 테이블 위 손을 인식해 같은 Wi-Fi의 PC로 보냅니다.
+        NSLocalNetworkUsageDescription: 같은 Wi-Fi의 PC가 이 기기에 접속해 깊이 영상을 받습니다.
+        UIRequiredDeviceCapabilities: [arkit]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiresFullScreen: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kidstable.depthstream
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
